@@ -1,0 +1,10 @@
+output_files/
+qdb/
+db/
+incremental_db/
+simulation/
+*.qws
+*.rpt
+*.summary
+__pycache__/
+.DS_Store
